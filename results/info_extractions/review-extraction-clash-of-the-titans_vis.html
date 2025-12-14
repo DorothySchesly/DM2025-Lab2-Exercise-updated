@@ -1,0 +1,238 @@
+<style>
+.lx-highlight { position: relative; border-radius:3px; padding:1px 2px;}
+.lx-highlight .lx-tooltip {
+  visibility: hidden;
+  opacity: 0;
+  transition: opacity 0.2s ease-in-out;
+  background: #333;
+  color: #fff;
+  text-align: left;
+  border-radius: 4px;
+  padding: 6px 8px;
+  position: absolute;
+  z-index: 1000;
+  bottom: 125%;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 12px;
+  max-width: 240px;
+  white-space: normal;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+.lx-highlight:hover .lx-tooltip { visibility: visible; opacity:1; }
+.lx-animated-wrapper { max-width: 100%; font-family: Arial, sans-serif; }
+.lx-controls {
+  background: #fafafa; border: 1px solid #90caf9; border-radius: 8px;
+  padding: 12px; margin-bottom: 16px;
+}
+.lx-button-row {
+  display: flex; justify-content: center; gap: 8px; margin-bottom: 12px;
+}
+.lx-control-btn {
+  background: #4285f4; color: white; border: none; border-radius: 4px;
+  padding: 8px 16px; cursor: pointer; font-size: 13px; font-weight: 500;
+  transition: background-color 0.2s;
+}
+.lx-control-btn:hover { background: #3367d6; }
+.lx-progress-container {
+  margin-bottom: 8px;
+}
+.lx-progress-slider {
+  width: 100%; margin: 0; appearance: none; height: 6px;
+  background: #ddd; border-radius: 3px; outline: none;
+}
+.lx-progress-slider::-webkit-slider-thumb {
+  appearance: none; width: 18px; height: 18px; background: #4285f4;
+  border-radius: 50%; cursor: pointer;
+}
+.lx-progress-slider::-moz-range-thumb {
+  width: 18px; height: 18px; background: #4285f4; border-radius: 50%;
+  cursor: pointer; border: none;
+}
+.lx-status-text {
+  text-align: center; font-size: 12px; color: #666; margin-top: 4px;
+}
+.lx-text-window {
+  font-family: monospace; white-space: pre-wrap; border: 1px solid #90caf9;
+  padding: 12px; max-height: 260px; overflow-y: auto; margin-bottom: 12px;
+  line-height: 1.6;
+}
+.lx-attributes-panel {
+  background: #fafafa; border: 1px solid #90caf9; border-radius: 6px;
+  padding: 8px 10px; margin-top: 8px; font-size: 13px;
+}
+.lx-current-highlight {
+  border-bottom: 4px solid #ff4444;
+  font-weight: bold;
+  animation: lx-pulse 1s ease-in-out;
+}
+@keyframes lx-pulse {
+  0% { text-decoration-color: #ff4444; }
+  50% { text-decoration-color: #ff0000; }
+  100% { text-decoration-color: #ff4444; }
+}
+.lx-legend {
+  font-size: 12px; margin-bottom: 8px;
+  padding-bottom: 8px; border-bottom: 1px solid #e0e0e0;
+}
+.lx-label {
+  display: inline-block;
+  padding: 2px 4px;
+  border-radius: 3px;
+  margin-right: 4px;
+  color: #000;
+}
+.lx-attr-key {
+  font-weight: 600;
+  color: #1565c0;
+  letter-spacing: 0.3px;
+}
+.lx-attr-value {
+  font-weight: 400;
+  opacity: 0.85;
+  letter-spacing: 0.2px;
+}
+
+/* Add optimizations with larger fonts and better readability for GIFs */
+.lx-gif-optimized .lx-text-window { font-size: 16px; line-height: 1.8; }
+.lx-gif-optimized .lx-attributes-panel { font-size: 15px; }
+.lx-gif-optimized .lx-current-highlight { text-decoration-thickness: 4px; }
+</style>
+    <div class="lx-animated-wrapper lx-gif-optimized">
+      <div class="lx-attributes-panel">
+        <div class="lx-legend">Highlights Legend: <span class="lx-label" style="background-color:#D2E3FC;">audience_impact</span> <span class="lx-label" style="background-color:#C8E6C9;">opinion_statement</span></div>
+        <div id="attributesContainer"></div>
+      </div>
+      <div class="lx-text-window" id="textWindow">
+        **Page 1**
+&quot;&quot;&quot;
+Terrifying battles between mortals and CGI 
+Clash of the Titans - Review by Roger Ebert 
+
+There are too many Greek gods for me to keep straight, since as a child I didn’t have action figures as a learning tool. I was 
+prepared to take notes during “Clash of the Titans” but only wrote down a single one: “Release the Kraken!” — Conan O’Brien. I 
+know I was intended to be terrified by the release of the Kraken, but all I could think of was O’Brien shouting “Release the bear!” 
+and then some guy in a bear suit runs out and sits on the lap of a guest. In this case, the Kraken is the nuclear option for Zeus, 
+who has been persuaded by Hades to put down a revolt by the upstart mortals of Argos. 
+The mortals are fed up with the whims of the gods. It would be one thing if they stayed on Olympus and killed time leaning on 
+pillars and addressing one another in thundering ultimatums. Now they meddle in the affairs of men. King Acrisius of Argos 
+declares war, and enlists the aid of a demi-god who has been found at sea. This is Perseus (Sam Worthington), son of Zeus 
+(Liam Neeson) and a human mother. He didn’t ask to be a savior but would be happier as a simple fisherman. You know the 
+type. 
+Zeus, it should be explained, disguised himself as the husband of Perseus’ mother and stole into her bedchamber to father the 
+boy. So he is a rapist. Just sayin’. Perseus so loved his mother and adoptive father that he will never forgive Poseidon for 
+drowning them and wants nothing to do with gods. Yet such is his destiny. 
+The outcome is told in “Clash of the Titans” with <span class="lx-highlight lx-current-highlight" data-idx="0" style="background-color:#C8E6C9;">impressive technical mastery</span> and <span class="lx-highlight" data-idx="1" style="background-color:#C8E6C9;">somewhat lesser dramatic command</span>. For its 
+intended audience, <span class="lx-highlight" data-idx="2" style="background-color:#D2E3FC;">I suspect this will play as a great entertainment</span>. <span class="lx-highlight" data-idx="3" style="background-color:#D2E3FC;">I enjoyed myself</span>, <span class="lx-highlight" data-idx="4" style="background-color:#D2E3FC;">particularly after they released the 
+Kraken</span>. There’s no particular dramatic conflict in the movie; Perseus has to wrestle with his demi-god ambiguity; Hades (Ralph 
+Fiennes) nurses a resentment against Zeus; he demands the sacrifice of King Acrisius’ daughter Andromeda (Alexa Davalos) to 
+spare the city, and the citizens seem prepared to get along very nicely without her. That’s about it. 
+It’s strange how the sacrifice of one person makes us uneasy. Earlier in the film, the entire fleet of Argos is lost at sea, with the 
+exception of the vessel holding Perseus. The king is philosophical: They were patriots. But the sacrifice of his own daughter — 
+now you’re talkin’ real death. 
+Most of the film involves terrifying battles between mortals and special effects. After Calibos has a hand chopped off, his fingers 
+grow into claws. Later, his blood drops start growing, creating a crowd of huge lobster monsters that come crawling over rocks 
+and snapping at everyone. Later in the film, inexplicably, these lobsters appear to be tame, and walk obediently across the 
+desert, bearing little houses on their backs for the mortals. What, did they forget they were the blood of Calibos? 
+There’s worse to come. Perseus and his comrades must invade the lair of Medusa, one of the three Gorgon girls, whose hair is a 
+writhing mass of snakes and body is a long, lethal snake’s tail. Look at her, and you’ll turn to stone! Maybe this explains the high 
+quality of Greek sculpture. The struggles with Medusa take place on ledges over a flaming lake of lava far below. She must be 
+beheaded, which Perseus does, thoughtfully keeping the head, which he carries around like the head of Alfredo Garcia. Is that a 
+spoiler? The story has been out since 490 B.C. 
+The climax is classic, with the fair Andromeda hung by her wrists and suspended in a clinging white gown over a flaming pit at 
+the edge of the sea. Meanwhile, Perseus flies to the rescue on the wings of the great flying horse Pegasus. The townspeople 
+clamor for her death, but lose their enthusiasm after the Kraken rears up from the sea. 
+<span class="lx-highlight" data-idx="5" style="background-color:#C8E6C9;">I like this kind of stuff.</span> <span class="lx-highlight" data-idx="6" style="background-color:#C8E6C9;">I don’t say it’s good cinema</span>, although <span class="lx-highlight" data-idx="7" style="background-color:#C8E6C9;">I recognize the craftsmanship that went into it</span>. <span class="lx-highlight" data-idx="8" style="background-color:#C8E6C9;">I don’t say it’s good 
+acting</span>, when the men have so much facial hair they all look like Liam Neeson. <span class="lx-highlight" data-idx="9" style="background-color:#C8E6C9;">I like the energy, the imagination, the silliness</span>. <span class="lx-highlight" data-idx="10" style="background-color:#C8E6C9;">I 
+even like the one guy who doesn’t have a beard</span>. That’s Perseus. From the first moment we see him as an adult until his last 
+scene in the movie, he has the Standard Regulation Macho-Length Stubble on his chin. And in a city where all the men go to 
+Jerry Garcia’s barber, he has a burr cut on the short clipper setting. 
+So do I recommend the movie? <span class="lx-highlight" data-idx="11" style="background-color:#C8E6C9;">Yes, if you intuit that this review is affectionate and have the same tolerance for goofy Greek 
+gods as I do</span>. One word of consumer advice, however. <span class="lx-highlight" data-idx="12" style="background-color:#C8E6C9;">Explain to kids that the movie was not filmed in 3-D and is only being 
+shown in 3-D in order to charge you an extra $5 a ticket</span>. I saw it in 2-D, and let me tell you, <span class="lx-highlight" data-idx="13" style="background-color:#C8E6C9;">it looked terrific</span>. Split the 
+difference: “We see it in 2-D, I save five bucks, and I increase your allowance by $2.50 this week.”
+&quot;&quot;&quot;
+
+
+      </div>
+      <div class="lx-controls">
+        <div class="lx-button-row">
+          <button class="lx-control-btn" onclick="playPause()">▶️ Play</button>
+          <button class="lx-control-btn" onclick="prevExtraction()">⏮ Previous</button>
+          <button class="lx-control-btn" onclick="nextExtraction()">⏭ Next</button>
+        </div>
+        <div class="lx-progress-container">
+          <input type="range" id="progressSlider" class="lx-progress-slider"
+                 min="0" max="13" value="0"
+                 onchange="jumpToExtraction(this.value)">
+        </div>
+        <div class="lx-status-text">
+          Entity <span id="entityInfo">1/14</span> |
+          Pos <span id="posInfo">[1594-1622]</span>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      (function() {
+        const extractions = [{"index": 0, "class": "opinion_statement", "text": "impressive technical mastery", "color": "#C8E6C9", "startPos": 1594, "endPos": 1622, "beforeText": "er forgive Poseidon for \ndrowning them and wants nothing to do with gods. Yet such is his destiny. \nThe outcome is told in \u201cClash of the Titans\u201d with ", "extractionText": "impressive technical mastery", "afterText": " and somewhat lesser dramatic command. For its \nintended audience, I suspect this will play as a great entertainment. I enjoyed myself, particularly a", "attributesHtml": "<div><strong>class:</strong> opinion_statement</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">subject</span>: <span class=\"lx-attr-value\">The outcome</span>, <span class=\"lx-attr-key\">sentiment</span>: <span class=\"lx-attr-value\">Positive</span>, <span class=\"lx-attr-key\">key_phrase</span>: <span class=\"lx-attr-value\">impressive technical mastery</span>}</div>"}, {"index": 1, "class": "opinion_statement", "text": "somewhat lesser dramatic command", "color": "#C8E6C9", "startPos": 1627, "endPos": 1659, "beforeText": " them and wants nothing to do with gods. Yet such is his destiny. \nThe outcome is told in \u201cClash of the Titans\u201d with impressive technical mastery and ", "extractionText": "somewhat lesser dramatic command", "afterText": ". For its \nintended audience, I suspect this will play as a great entertainment. I enjoyed myself, particularly after they released the \nKraken. There", "attributesHtml": "<div><strong>class:</strong> opinion_statement</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">subject</span>: <span class=\"lx-attr-value\">The outcome</span>, <span class=\"lx-attr-key\">sentiment</span>: <span class=\"lx-attr-value\">Negative</span>, <span class=\"lx-attr-key\">key_phrase</span>: <span class=\"lx-attr-value\">lesser dramatic command</span>}</div>"}, {"index": 2, "class": "audience_impact", "text": "I suspect this will play as a great entertainment", "color": "#D2E3FC", "startPos": 1689, "endPos": 1738, "beforeText": "ny. \nThe outcome is told in \u201cClash of the Titans\u201d with impressive technical mastery and somewhat lesser dramatic command. For its \nintended audience, ", "extractionText": "I suspect this will play as a great entertainment", "afterText": ". I enjoyed myself, particularly after they released the \nKraken. There\u2019s no particular dramatic conflict in the movie; Perseus has to wrestle with hi", "attributesHtml": "<div><strong>class:</strong> audience_impact</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">emotion_evoked</span>: <span class=\"lx-attr-value\">entertainment</span>, <span class=\"lx-attr-key\">causal_element</span>: <span class=\"lx-attr-value\">The film</span>, <span class=\"lx-attr-key\">target_audience</span>: <span class=\"lx-attr-value\">its intended audience</span>}</div>"}, {"index": 3, "class": "audience_impact", "text": "I enjoyed myself", "color": "#D2E3FC", "startPos": 1740, "endPos": 1756, "beforeText": "ith impressive technical mastery and somewhat lesser dramatic command. For its \nintended audience, I suspect this will play as a great entertainment. ", "extractionText": "I enjoyed myself", "afterText": ", particularly after they released the \nKraken. There\u2019s no particular dramatic conflict in the movie; Perseus has to wrestle with his demi-god ambigui", "attributesHtml": "<div><strong>class:</strong> audience_impact</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">emotion_evoked</span>: <span class=\"lx-attr-value\">enjoyment</span>, <span class=\"lx-attr-key\">causal_element</span>: <span class=\"lx-attr-value\">The film</span>, <span class=\"lx-attr-key\">target_audience</span>: <span class=\"lx-attr-value\">the reviewer</span>}</div>"}, {"index": 4, "class": "audience_impact", "text": "particularly after they released the Kraken", "color": "#D2E3FC", "startPos": 1758, "endPos": 1802, "beforeText": "hnical mastery and somewhat lesser dramatic command. For its \nintended audience, I suspect this will play as a great entertainment. I enjoyed myself, ", "extractionText": "particularly after they released the \nKraken", "afterText": ". There\u2019s no particular dramatic conflict in the movie; Perseus has to wrestle with his demi-god ambiguity; Hades (Ralph \nFiennes) nurses a resentment", "attributesHtml": "<div><strong>class:</strong> audience_impact</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">emotion_evoked</span>: <span class=\"lx-attr-value\">enjoyment</span>, <span class=\"lx-attr-key\">causal_element</span>: <span class=\"lx-attr-value\">the release of the Kraken</span>, <span class=\"lx-attr-key\">target_audience</span>: <span class=\"lx-attr-value\">the reviewer</span>}</div>"}, {"index": 5, "class": "opinion_statement", "text": "I like this kind of stuff.", "color": "#C8E6C9", "startPos": 3859, "endPos": 3885, "beforeText": "he wings of the great flying horse Pegasus. The townspeople \nclamor for her death, but lose their enthusiasm after the Kraken rears up from the sea. \n", "extractionText": "I like this kind of stuff.", "afterText": " I don\u2019t say it\u2019s good cinema, although I recognize the craftsmanship that went into it. I don\u2019t say it\u2019s good \nacting, when the men have so much faci", "attributesHtml": "<div><strong>class:</strong> opinion_statement</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">subject</span>: <span class=\"lx-attr-value\">The film&#x27;s genre/content</span>, <span class=\"lx-attr-key\">sentiment</span>: <span class=\"lx-attr-value\">Positive</span>, <span class=\"lx-attr-key\">key_phrase</span>: <span class=\"lx-attr-value\">like this kind of stuff</span>}</div>"}, {"index": 6, "class": "opinion_statement", "text": "I don\u2019t say it\u2019s good cinema", "color": "#C8E6C9", "startPos": 3886, "endPos": 3914, "beforeText": "g horse Pegasus. The townspeople \nclamor for her death, but lose their enthusiasm after the Kraken rears up from the sea. \nI like this kind of stuff. ", "extractionText": "I don\u2019t say it\u2019s good cinema", "afterText": ", although I recognize the craftsmanship that went into it. I don\u2019t say it\u2019s good \nacting, when the men have so much facial hair they all look like Li", "attributesHtml": "<div><strong>class:</strong> opinion_statement</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">subject</span>: <span class=\"lx-attr-value\">cinema</span>, <span class=\"lx-attr-key\">sentiment</span>: <span class=\"lx-attr-value\">Negative</span>, <span class=\"lx-attr-key\">key_phrase</span>: <span class=\"lx-attr-value\">not good</span>}</div>"}, {"index": 7, "class": "opinion_statement", "text": "I recognize the craftsmanship that went into it", "color": "#C8E6C9", "startPos": 3925, "endPos": 3972, "beforeText": "r for her death, but lose their enthusiasm after the Kraken rears up from the sea. \nI like this kind of stuff. I don\u2019t say it\u2019s good cinema, although ", "extractionText": "I recognize the craftsmanship that went into it", "afterText": ". I don\u2019t say it\u2019s good \nacting, when the men have so much facial hair they all look like Liam Neeson. I like the energy, the imagination, the silline", "attributesHtml": "<div><strong>class:</strong> opinion_statement</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">subject</span>: <span class=\"lx-attr-value\">craftsmanship</span>, <span class=\"lx-attr-key\">sentiment</span>: <span class=\"lx-attr-value\">Positive</span>, <span class=\"lx-attr-key\">key_phrase</span>: <span class=\"lx-attr-value\">recognize the craftsmanship</span>}</div>"}, {"index": 8, "class": "opinion_statement", "text": "I don\u2019t say it\u2019s good acting", "color": "#C8E6C9", "startPos": 3974, "endPos": 4003, "beforeText": "the Kraken rears up from the sea. \nI like this kind of stuff. I don\u2019t say it\u2019s good cinema, although I recognize the craftsmanship that went into it. ", "extractionText": "I don\u2019t say it\u2019s good \nacting", "afterText": ", when the men have so much facial hair they all look like Liam Neeson. I like the energy, the imagination, the silliness. I \neven like the one guy wh", "attributesHtml": "<div><strong>class:</strong> opinion_statement</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">subject</span>: <span class=\"lx-attr-value\">acting</span>, <span class=\"lx-attr-key\">sentiment</span>: <span class=\"lx-attr-value\">Negative</span>, <span class=\"lx-attr-key\">key_phrase</span>: <span class=\"lx-attr-value\">not good</span>}</div>"}, {"index": 9, "class": "opinion_statement", "text": "I like the energy, the imagination, the silliness", "color": "#C8E6C9", "startPos": 4075, "endPos": 4124, "beforeText": "I recognize the craftsmanship that went into it. I don\u2019t say it\u2019s good \nacting, when the men have so much facial hair they all look like Liam Neeson. ", "extractionText": "I like the energy, the imagination, the silliness", "afterText": ". I \neven like the one guy who doesn\u2019t have a beard. That\u2019s Perseus. From the first moment we see him as an adult until his last \nscene in the movie, ", "attributesHtml": "<div><strong>class:</strong> opinion_statement</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">subject</span>: <span class=\"lx-attr-value\">energy, imagination, silliness</span>, <span class=\"lx-attr-key\">sentiment</span>: <span class=\"lx-attr-value\">Positive</span>, <span class=\"lx-attr-key\">key_phrase</span>: <span class=\"lx-attr-value\">like the energy, the imagination, the silliness</span>}</div>"}, {"index": 10, "class": "opinion_statement", "text": "I even like the one guy who doesn\u2019t have a beard", "color": "#C8E6C9", "startPos": 4126, "endPos": 4175, "beforeText": "don\u2019t say it\u2019s good \nacting, when the men have so much facial hair they all look like Liam Neeson. I like the energy, the imagination, the silliness. ", "extractionText": "I \neven like the one guy who doesn\u2019t have a beard", "afterText": ". That\u2019s Perseus. From the first moment we see him as an adult until his last \nscene in the movie, he has the Standard Regulation Macho-Length Stubble", "attributesHtml": "<div><strong>class:</strong> opinion_statement</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">subject</span>: <span class=\"lx-attr-value\">the one guy who doesn\u2019t have a beard</span>, <span class=\"lx-attr-key\">sentiment</span>: <span class=\"lx-attr-value\">Positive</span>, <span class=\"lx-attr-key\">key_phrase</span>: <span class=\"lx-attr-value\">like</span>}</div>"}, {"index": 11, "class": "opinion_statement", "text": "Yes, if you intuit that this review is affectionate and have the same tolerance for goofy Greek gods as I do", "color": "#C8E6C9", "startPos": 4479, "endPos": 4588, "beforeText": "his chin. And in a city where all the men go to \nJerry Garcia\u2019s barber, he has a burr cut on the short clipper setting. \nSo do I recommend the movie? ", "extractionText": "Yes, if you intuit that this review is affectionate and have the same tolerance for goofy Greek \ngods as I do", "afterText": ". One word of consumer advice, however. Explain to kids that the movie was not filmed in 3-D and is only being \nshown in 3-D in order to charge you an", "attributesHtml": "<div><strong>class:</strong> opinion_statement</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">subject</span>: <span class=\"lx-attr-value\">the movie</span>, <span class=\"lx-attr-key\">sentiment</span>: <span class=\"lx-attr-value\">Positive</span>, <span class=\"lx-attr-key\">key_phrase</span>: <span class=\"lx-attr-value\">recommend</span>}</div>"}, {"index": 12, "class": "opinion_statement", "text": "Explain to kids that the movie was not filmed in 3-D and is only being shown in 3-D in order to charge you an extra $5 a ticket", "color": "#C8E6C9", "startPos": 4628, "endPos": 4756, "beforeText": " Yes, if you intuit that this review is affectionate and have the same tolerance for goofy Greek \ngods as I do. One word of consumer advice, however. ", "extractionText": "Explain to kids that the movie was not filmed in 3-D and is only being \nshown in 3-D in order to charge you an extra $5 a ticket", "afterText": ". I saw it in 2-D, and let me tell you, it looked terrific. Split the \ndifference: \u201cWe see it in 2-D, I save five bucks, and I increase your allowance", "attributesHtml": "<div><strong>class:</strong> opinion_statement</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">subject</span>: <span class=\"lx-attr-value\">the movie</span>, <span class=\"lx-attr-key\">sentiment</span>: <span class=\"lx-attr-value\">Negative</span>, <span class=\"lx-attr-key\">key_phrase</span>: <span class=\"lx-attr-value\">not filmed in 3-D and is only being shown in 3-D in order to charge you an extra $5 a ticket</span>}</div>"}, {"index": 13, "class": "opinion_statement", "text": "it looked terrific", "color": "#C8E6C9", "startPos": 4796, "endPos": 4814, "beforeText": "at the movie was not filmed in 3-D and is only being \nshown in 3-D in order to charge you an extra $5 a ticket. I saw it in 2-D, and let me tell you, ", "extractionText": "it looked terrific", "afterText": ". Split the \ndifference: \u201cWe see it in 2-D, I save five bucks, and I increase your allowance by $2.50 this week.\u201d\n&quot;&quot;&quot;\n\n", "attributesHtml": "<div><strong>class:</strong> opinion_statement</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">subject</span>: <span class=\"lx-attr-value\">it</span>, <span class=\"lx-attr-key\">sentiment</span>: <span class=\"lx-attr-value\">Positive</span>, <span class=\"lx-attr-key\">key_phrase</span>: <span class=\"lx-attr-value\">looked terrific</span>}</div>"}];
+        let currentIndex = 0;
+        let isPlaying = false;
+        let animationInterval = null;
+        let animationSpeed = 1.0;
+
+        function updateDisplay() {
+          const extraction = extractions[currentIndex];
+          if (!extraction) return;
+
+          document.getElementById('attributesContainer').innerHTML = extraction.attributesHtml;
+          document.getElementById('entityInfo').textContent = (currentIndex + 1) + '/' + extractions.length;
+          document.getElementById('posInfo').textContent = '[' + extraction.startPos + '-' + extraction.endPos + ']';
+          document.getElementById('progressSlider').value = currentIndex;
+
+          const playBtn = document.querySelector('.lx-control-btn');
+          if (playBtn) playBtn.textContent = isPlaying ? '⏸ Pause' : '▶️ Play';
+
+          const prevHighlight = document.querySelector('.lx-text-window .lx-current-highlight');
+          if (prevHighlight) prevHighlight.classList.remove('lx-current-highlight');
+          const currentSpan = document.querySelector('.lx-text-window span[data-idx="' + currentIndex + '"]');
+          if (currentSpan) {
+            currentSpan.classList.add('lx-current-highlight');
+            currentSpan.scrollIntoView({block: 'center', behavior: 'smooth'});
+          }
+        }
+
+        function nextExtraction() {
+          currentIndex = (currentIndex + 1) % extractions.length;
+          updateDisplay();
+        }
+
+        function prevExtraction() {
+          currentIndex = (currentIndex - 1 + extractions.length) % extractions.length;
+          updateDisplay();
+        }
+
+        function jumpToExtraction(index) {
+          currentIndex = parseInt(index);
+          updateDisplay();
+        }
+
+        function playPause() {
+          if (isPlaying) {
+            clearInterval(animationInterval);
+            isPlaying = false;
+          } else {
+            animationInterval = setInterval(nextExtraction, animationSpeed * 1000);
+            isPlaying = true;
+          }
+          updateDisplay();
+        }
+
+        window.playPause = playPause;
+        window.nextExtraction = nextExtraction;
+        window.prevExtraction = prevExtraction;
+        window.jumpToExtraction = jumpToExtraction;
+
+        updateDisplay();
+      })();
+    </script>
